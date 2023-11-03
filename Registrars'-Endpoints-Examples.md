@@ -39,3 +39,33 @@ curl --location 'http://localhost:5000/api/courses/' \
     "title": "TEST TEST"
 }
 ```
+
+## Create a new class
+
+**Request**
+```bash
+curl --location 'https://449gateway.learncs.io/api/classes/' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6ImFjY2Vzcy10b2tlbi1rZXkifQ.eyJhdWQiOiJrcmFrZW5kLmxvY2FsLmdkIiwiZXhwIjoxNjk4OTcyMzY1LCJmaXJzdF9uYW1lIjoiTmF0aGFuIiwiaXNzIjoiYXV0aC5sb2NhbC5nZCIsImp0aSI6IjIiLCJsYXN0X25hbWUiOiJOZ3V5ZW4iLCJyb2xlcyI6WyJTdHVkZW50IiwiSW5zdHJ1Y3RvciIsIlJlZ2lzdHJhIl0sInN1YiI6Im5hdGhhbiJ9.UGxuGV_E9OccalTtcSOVvrhEQ8o8nM-Yo0Ok2EhwCovy_deQArqP3IY57aE3x4BzcFdCQNmRDCkKAJy9YEJbiqmMDCTi_u7peuzGL9OMoR0HX796ZREl04QUOMSbZ5JT5LpeWm9Ef58xgVwFf0kdlzZ8E7cbGnqPwgLS4yoMa0jTuqW5by5SyRKQWBaNpR337Yfc4g3UQxqnogZUrHy4l1k8mffke_R5ztOghkKephUuTV1uwensXbtxxtJnI-Nzi05EC2eaw84uy9JrStTtDBGq3lYd8O3md-nZObm0H3XdMrJg296meAvXeNFjYsBLSkYmLSRo9Kk87MsHcGod4A' \
+--data '{
+"dept_code": "SOC",
+"course_num": 301,
+"section_no": 2,
+"academic_year": 2024,
+"semester": "FA",
+"instructor_id": 1,
+"room_num": 205,
+"room_capacity": 40,
+"course_start_date": "2023-06-12",
+"enrollment_start": "2023-06-01 09:00:00",
+"enrollment_end": "2024-06-15 17:00:00"
+}'
+```
+
+**Response**
+```json
+{
+    "detail": "Success",
+    "inserted_id": 17
+}
+```
