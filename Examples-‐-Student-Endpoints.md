@@ -33,7 +33,7 @@ curl --location 'http://localhost:5000/api/classes/available/' \
 
 **Request**
 ```bash
-curl --location 'https://449gateway.learncs.io/api/classes/2/waitlist' \
+curl --location 'http://localhost:5000/api/classes/2/waitlist' \
 --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6ImFjY2Vzcy10b2tlbi1rZXkifQ.eyJhdWQiOiJrcmFrZW5kLmxvY2FsLmdkIiwiZXhwIjoxNjk4OTczODU4LCJmaXJzdF9uYW1lIjoiTmF0aGFuIiwiaXNzIjoiYXV0aC5sb2NhbC5nZCIsImp0aSI6IjIiLCJsYXN0X25hbWUiOiJOZ3V5ZW4iLCJyb2xlcyI6WyJTdHVkZW50IiwiSW5zdHJ1Y3RvciIsIlJlZ2lzdHJhIl0sInN1YiI6Im5hdGhhbiJ9.QTSnbCeJyzGuVxr08yeltZVDasQKR6iXPPIDDHgVaPQ5HxFWZrph_pRonyM1yF-UfNQX0QDWWOWn6Pb10Eb_16FYisicl0KlwuUSungFJMxD-5K-zWKT8Msu1vNyF5cvWlrauk1Rf-69-G_3n7GtRAmpBphzoD7cQcUavxqVs47nYqeBmGP8fTruNYuNi8BXbNY8Pec-QM8iP50SgkrtJfbQU-2j5hVBPsZpYypb39YWRIz_ZCZvf7X8ZSVPpJvMi4uu7GFlxChQ5reXyZSiQYyu_vvJXpUo2AIC1OOauGUWd8AFM7ZhQxmo3Xa6Bj16dtEUHqxWm7LdZVm3dga26w'
 ```
 
@@ -79,7 +79,7 @@ curl --location 'https://449gateway.learncs.io/api/classes/2/waitlist' \
 
 **Request**
 ```bash
-curl --location 'https://449gateway.learncs.io/api/waitlist/17/position' \
+curl --location 'http://localhost:5000/api/waitlist/17/position' \
 --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6ImFjY2Vzcy10b2tlbi1rZXkifQ.eyJhdWQiOiJrcmFrZW5kLmxvY2FsLmdkIiwiZXhwIjoxNjk4OTczODU4LCJmaXJzdF9uYW1lIjoiTmF0aGFuIiwiaXNzIjoiYXV0aC5sb2NhbC5nZCIsImp0aSI6IjIiLCJsYXN0X25hbWUiOiJOZ3V5ZW4iLCJyb2xlcyI6WyJTdHVkZW50IiwiSW5zdHJ1Y3RvciIsIlJlZ2lzdHJhIl0sInN1YiI6Im5hdGhhbiJ9.QTSnbCeJyzGuVxr08yeltZVDasQKR6iXPPIDDHgVaPQ5HxFWZrph_pRonyM1yF-UfNQX0QDWWOWn6Pb10Eb_16FYisicl0KlwuUSungFJMxD-5K-zWKT8Msu1vNyF5cvWlrauk1Rf-69-G_3n7GtRAmpBphzoD7cQcUavxqVs47nYqeBmGP8fTruNYuNi8BXbNY8Pec-QM8iP50SgkrtJfbQU-2j5hVBPsZpYypb39YWRIz_ZCZvf7X8ZSVPpJvMi4uu7GFlxChQ5reXyZSiQYyu_vvJXpUo2AIC1OOauGUWd8AFM7ZhQxmo3Xa6Bj16dtEUHqxWm7LdZVm3dga26w'
 ```
 
@@ -94,7 +94,7 @@ curl --location 'https://449gateway.learncs.io/api/waitlist/17/position' \
 
 **Request**
 ```bash
-curl --location 'https://449gateway.learncs.io/api/enrollment/' \
+curl --location 'http://localhost:5000/api/enrollment/' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6ImFjY2Vzcy10b2tlbi1rZXkifQ.eyJhdWQiOiJrcmFrZW5kLmxvY2FsLmdkIiwiZXhwIjoxNjk4OTczODU4LCJmaXJzdF9uYW1lIjoiTmF0aGFuIiwiaXNzIjoiYXV0aC5sb2NhbC5nZCIsImp0aSI6IjIiLCJsYXN0X25hbWUiOiJOZ3V5ZW4iLCJyb2xlcyI6WyJTdHVkZW50IiwiSW5zdHJ1Y3RvciIsIlJlZ2lzdHJhIl0sInN1YiI6Im5hdGhhbiJ9.QTSnbCeJyzGuVxr08yeltZVDasQKR6iXPPIDDHgVaPQ5HxFWZrph_pRonyM1yF-UfNQX0QDWWOWn6Pb10Eb_16FYisicl0KlwuUSungFJMxD-5K-zWKT8Msu1vNyF5cvWlrauk1Rf-69-G_3n7GtRAmpBphzoD7cQcUavxqVs47nYqeBmGP8fTruNYuNi8BXbNY8Pec-QM8iP50SgkrtJfbQU-2j5hVBPsZpYypb39YWRIz_ZCZvf7X8ZSVPpJvMi4uu7GFlxChQ5reXyZSiQYyu_vvJXpUo2AIC1OOauGUWd8AFM7ZhQxmo3Xa6Bj16dtEUHqxWm7LdZVm3dga26w' \
 --data '{
@@ -113,7 +113,7 @@ curl --location 'https://449gateway.learncs.io/api/enrollment/' \
 
 **Request**
 ```bash
-curl --location --request DELETE 'https://449gateway.learncs.io/api/enrollment/16/' \
+curl --location --request DELETE 'http://localhost:5000/api/enrollment/16/' \
 --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6ImFjY2Vzcy10b2tlbi1rZXkifQ.eyJhdWQiOiJrcmFrZW5kLmxvY2FsLmdkIiwiZXhwIjoxNjk4OTczODU4LCJmaXJzdF9uYW1lIjoiTmF0aGFuIiwiaXNzIjoiYXV0aC5sb2NhbC5nZCIsImp0aSI6IjIiLCJsYXN0X25hbWUiOiJOZ3V5ZW4iLCJyb2xlcyI6WyJTdHVkZW50IiwiSW5zdHJ1Y3RvciIsIlJlZ2lzdHJhIl0sInN1YiI6Im5hdGhhbiJ9.QTSnbCeJyzGuVxr08yeltZVDasQKR6iXPPIDDHgVaPQ5HxFWZrph_pRonyM1yF-UfNQX0QDWWOWn6Pb10Eb_16FYisicl0KlwuUSungFJMxD-5K-zWKT8Msu1vNyF5cvWlrauk1Rf-69-G_3n7GtRAmpBphzoD7cQcUavxqVs47nYqeBmGP8fTruNYuNi8BXbNY8Pec-QM8iP50SgkrtJfbQU-2j5hVBPsZpYypb39YWRIz_ZCZvf7X8ZSVPpJvMi4uu7GFlxChQ5reXyZSiQYyu_vvJXpUo2AIC1OOauGUWd8AFM7ZhQxmo3Xa6Bj16dtEUHqxWm7LdZVm3dga26w'
 ```
 
@@ -128,7 +128,7 @@ curl --location --request DELETE 'https://449gateway.learncs.io/api/enrollment/1
 
 **Request**
 ```bash
-curl --location --request DELETE 'https://449gateway.learncs.io/api/waitlist/17/' \
+curl --location --request DELETE 'http://localhost:5000/api/waitlist/17/' \
 --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6ImFjY2Vzcy10b2tlbi1rZXkifQ.eyJhdWQiOiJrcmFrZW5kLmxvY2FsLmdkIiwiZXhwIjoxNjk4OTc0ODUzLCJmaXJzdF9uYW1lIjoiTmF0aGFuIiwiaXNzIjoiYXV0aC5sb2NhbC5nZCIsImp0aSI6IjMiLCJsYXN0X25hbWUiOiJOZ3V5ZW4iLCJyb2xlcyI6WyJTdHVkZW50IiwiSW5zdHJ1Y3RvciIsIlJlZ2lzdHJhIl0sInN1YiI6Im5hdGhhbjMifQ.BCawjw_a0Xo6vn5ZdXBBnxmF94OIHt_Uxe503yfeUEzGNlnJ6-KVXyoqpFjyA-LJOb2Lx4jPe9erGJxvA79zvicJo1kcJyRqW_z50Yh-T-WOzCkVvbjX6yb_GkiQbQzak5cvKtQdMt1qrtqrEdqVxosxHvaLbj9sqaUm91WYy1tvv9dtX6f7iqdtPgjFVKJPFzVk-MQ_CbiSiCPybOlaBwMnOmXy1iZp5OqS1JF-LsKysMDesNQjaUvaWLoNpe0UCkJe8q36I3Gcl4MJABdsqP18QhZiG9L3eMOZq38FBx1pu7TONYJkHuJ2ALhy_N-D7DhDyO533GkjhEwqL6adGA'
 ```
 
